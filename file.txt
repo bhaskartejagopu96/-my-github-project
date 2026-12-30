@@ -1,3 +1,2 @@
 Welcome to Git collaboration.
-This file was modified by User 2.
-
+This conflict has been resolved successfully.
