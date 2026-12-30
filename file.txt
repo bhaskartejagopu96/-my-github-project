@@ -1,2 +1,3 @@
 Welcome to Git collaboration.
-This is the original content.
+This file was modified by User 2.
+
